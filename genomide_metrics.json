@@ -1,0 +1,25 @@
+{
+  "auc_roc": 0.9825,
+  "auc_pr": 0.9786,
+  "sensitivity": 0.9048,
+  "specificity": 0.9371,
+  "ppv": 0.923,
+  "npv": 0.9219,
+  "n_train": 20040,
+  "n_val": 2227,
+  "n_test": 5567,
+  "confusion_matrix": [
+    [
+      2844,
+      191
+    ],
+    [
+      241,
+      2291
+    ]
+  ],
+  "k_neighbors": 6,
+  "architecture": "GATv2: 13\u2192512(4h)\u2192256(2h)\u2192128(1h)\u219264\u21921",
+  "note": "CADD and IMPACT excluded \u2014 data leakage (target defined by CADD\u226520)",
+  "graph_note": "k-NN graph in feature space; 80% neighbor label agreement"
+}
